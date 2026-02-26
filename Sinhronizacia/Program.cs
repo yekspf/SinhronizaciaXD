@@ -1,0 +1,5 @@
+﻿
+using Sinhronizacia;
+
+
+AccountDemo.RunDemo();
